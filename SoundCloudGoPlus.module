@@ -1,9 +1,3 @@
-# =========================================================
-# SoundCloud Go+ cho Shadowrocket - v1.0 (2026-12-23)
-# Mở khóa SoundCloud Go+ (plan high_tier / go-plus, offline_sync, no_audio_ads, hq_audio).
-# Ẩn tab Upgrade + badge "listen without ads" (GraphQL appleUpsellsLegacy).
-# Yêu cầu: config đang dùng có HTTPS Decryption BẬT + CA đã cài & tin cậy.
-# =========================================================
 #!name=SoundCloud Go+
 #!desc=Mở khóa SoundCloud Go+ (Go Plus): plan high_tier, offline_sync, no_audio_ads, hq_audio; ẩn tab Upgrade. Cần HTTPS Decryption + tin cậy CA của config đang dùng.
 #!author=tdzinz
